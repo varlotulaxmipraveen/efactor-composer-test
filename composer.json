@@ -1,0 +1,12 @@
+{
+    "name": "efactor/composer-test",
+    "description": "EFACTOR Composer deployment acceptance test",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "monolog/monolog": "^3.0"
+    },
+    "config": {
+        "allow-plugins": false
+    }
+}
